@@ -6,11 +6,11 @@ import { useState } from 'react';
 const posts = [
   {
     slug: 'nextjs-seo-complete-guide',
-    title: 'The Complete Next.js SEO Guide for 2025',
+    title: 'The Complete Next.js SEO Guide for 2026',
     description: 'Everything you need to know about implementing technical SEO in a Next.js 14+ application — metadata API, sitemaps, structured data, and Core Web Vitals.',
     category: 'SEO',
     readTime: '8 min read',
-    date: 'Dec 2025',
+    date: 'Mar 2026',
     featured: true,
   },
   {
@@ -28,7 +28,7 @@ const posts = [
     description: 'Practical techniques for optimizing Next.js applications — image optimization, font loading, bundle splitting, and measuring what matters.',
     category: 'Performance',
     readTime: '7 min read',
-    date: 'Nov 2025',
+    date: 'Feb 2026',
     featured: false,
   },
   {
@@ -47,15 +47,6 @@ const posts = [
     category: 'Database',
     readTime: '6 min read',
     date: 'Oct 2025',
-    featured: false,
-  },
-  {
-    slug: 'freelance-web-developer-guide',
-    title: 'How I Started Freelancing as a Web Developer in India',
-    description: 'My honest experience starting freelance web development — finding clients, pricing projects, managing expectations, and building a reputation.',
-    category: 'Career',
-    readTime: '5 min read',
-    date: 'Sep 2025',
     featured: false,
   },
 ];

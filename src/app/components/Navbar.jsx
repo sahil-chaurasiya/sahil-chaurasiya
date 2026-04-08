@@ -10,6 +10,7 @@ const links = [
   { name: 'Services', path: '/services' },
   { name: 'Projects', path: '/project' },
   { name: 'Blog', path: '/blog' },
+  // { name: 'Case Studies', path: '/case-studies' },  
   { name: 'Contact', path: '/contact' },
 ];
 
